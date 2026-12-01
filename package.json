@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-gabriela",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "htmlhint \"*.html\""
+  },
+  "devDependencies": {
+    "htmlhint": "^1.1.4"
+  }
+}
