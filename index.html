@@ -7,14 +7,22 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Gabriela</h1>
-    <p>Estudante de tecnologia e futura profissional DevOps</p>
-  </header>
+  <nav class="menu">
+    <a href="#sobre">Sobre</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
 
-      <section id="habilidades">
+  <main>
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <p>Escreva aqui uma breve apresentação sobre você, sua formação e seus objetivos.</p>
+    </section>
+
+    <section id="habilidades">
       <h2>Habilidades técnicas</h2>
-      <ul>
+      <ul class="chips">
         <li>HTML e CSS</li>
         <li>Git e GitHub</li>
         <li>GitHub Actions (CI/CD)</li>
@@ -24,25 +32,25 @@
 
     <section id="projetos">
       <h2>Projetos</h2>
-      <article>
-        <h3>Portfólio com CI/CD</h3>
-        <p>Site publicado automaticamente com GitHub Actions e GitHub Pages.</p>
-      </article>
-      <article>
-      </article>
+      <div class="projetos">
+        <article>
+          <h3>Portfólio com CI/CD</h3>
+          <p>Site publicado automaticamente com GitHub Actions e GitHub Pages.</p>
+        </article>
+            </div>
     </section>
 
     <section id="contato">
       <h2>Redes sociais</h2>
-      <ul>
+      <ul class="redes">
         <li><a href="https://github.com/gvalerioz">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/gabriela-val%C3%A9rio-83aa8a24b">LinkedIn</a></li>
+        <li><a href="https://www.linkedin.com/in/gvalerioz">LinkedIn</a></li>
       </ul>
     </section>
   </main>
 
   <footer>
-    <p>2026 Gabriela</p>
+    <p>&copy; 2026 Gabriela</p>
   </footer>
 </body>
 </html>
