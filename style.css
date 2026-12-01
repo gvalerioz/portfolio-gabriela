@@ -1,65 +1,66 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriela | Portfólio Profissional</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu">
+    <a href="#sobre">Sobre</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
 
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f4f6f8;
-  color: #222;
-  line-height: 1.6;
-}
+  <header>
+    <img src="images/foto.jpg" alt="Foto de Gabriela" class="foto">
+    <h1>Gabriela</h1>
+    <p>Estudante de tecnologia e futura profissional DevOps</p>
+  </header>
 
-header {
-  background: #1f3c88;
-  color: #fff;
-  text-align: center;
-  padding: 40px 20px;
-}
+  <main>
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <p>Escreva aqui uma breve apresentação sobre você, sua formação e seus objetivos.</p>
+    </section>
 
-.foto {
-  width: 140px;
-  height: 140px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 4px solid #fff;
-  margin-bottom: 15px;
-}
+    <section id="habilidades">
+      <h2>Habilidades técnicas</h2>
+      <ul class="chips">
+        <li>HTML e CSS</li>
+        <li>Git e GitHub</li>
+        <li>GitHub Actions (CI/CD)</li>
+        <li>Linux e linha de comando</li>
+      </ul>
+    </section>
 
-main {
-  max-width: 800px;
-  margin: 30px auto;
-  padding: 0 20px;
-}
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="projetos">
+        <article>
+          <h3>Portfólio com CI/CD</h3>
+          <p>Site publicado automaticamente com GitHub Actions e GitHub Pages.</p>
+        </article>
+        <article>
+          <h3>Projeto 2</h3>
+          <p>Descreva aqui em uma ou duas frases o que você fez.</p>
+        </article>
+      </div>
+    </section>
 
-section {
-  background: #fff;
-  padding: 20px;
-  margin-bottom: 20px;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-}
+    <section id="contato">
+      <h2>Redes sociais</h2>
+      <ul class="redes">
+        <li><a href="https://github.com/gvalerioz">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/SEU-PERFIL">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
 
-h2 {
-  color: #1f3c88;
-  margin-bottom: 10px;
-}
-
-ul {
-  padding-left: 20px;
-}
-
-article {
-  margin-bottom: 15px;
-}
-
-a {
-  color: #1f3c88;
-}
-
-footer {
-  text-align: center;
-  padding: 20px;
-  color: #555;
-}
+  <footer>
+    <p>&copy; 2026 Gabriela</p>
+  </footer>
+</body>
+</html>
